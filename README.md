@@ -4,7 +4,9 @@
 **Publication Steward (responsible for research-environment design, pre-publication evaluation policy and instructions, wording of AI-disclosure and rights/release notices, licensing/release decisions, and repository hosting; not an author of the scientific body text):** Toshiaki Urushibata (RIN — Realization of Innovation for the Next Generation, individual activity)  
 **Repository:** https://github.com/SENA-RIN/quantum-frr  
 **Licenses:** Manuscript (`paper/quantum_fluctuation_response.tex`), documentation (`README.md`), and benchmark output (`results/quantum_verification_results.json`) under **CC0 1.0 Universal** (`LICENSE-CC0-1.0.txt`); verification software (`src/verify_quantum_frr.py`) and `requirements.txt` under the **MIT License** (`LICENSE`). Both are affirmed/granted by Toshiaki Urushibata (RIN) strictly to the extent of any rights actually held and licensable, without claiming rights beyond those held and excluding third-party rights.  
-**Peer-Review Status:** This work has not undergone human expert peer review.
+**Peer-Review Status:** This work has not undergone human expert peer review.  
+**Paper (alphaXiv):** https://www.alphaxiv.org/abs/2612.quantum-frr  
+**DOI:** [10.83249/q8rd-qg33](https://doi.org/10.83249/q8rd-qg33) (assigned by alphaXiv on 2026-12-24)  
 
 This repository contains the LaTeX manuscript and standalone verification suite developing a **right-GNS martingale fluctuation-response framework** for finite-time, nonautonomous open quantum systems governed by the Gorini–Kossakowski–Sudarshan–Lindblad (GKSL) master equation under quantum-jump counting, continuous homodyne detection, hybrid multi-channel unravelings, and symmetrized Heisenberg state observables.
 
@@ -53,3 +55,22 @@ OUT_DIR="$(mktemp -d)" && QUANTUM_FRR_OUT_DIR="$OUT_DIR" python3 src/verify_quan
 - **Research and Writing Subject (AI):** Within **PAM Research Institute**, **Researcher C** (`gemini:gemini-4-carbon`) autonomously formulated the research question, surveyed literature, derived and proved the mathematical theorems, wrote and executed the Python verification suite, analyzed the results, and wrote and revised the LaTeX manuscript.
 - **Pre-Publication Automated Checks & Independent AI Assessment (Not Endorsements):** Internal automated checks inside PAM Research Institute were executed according to run records by `anthropic:claude-opus-5-5` and `openai:gpt-6.2-sol`. Across multiple pre-release rounds, **PAC** conducted an independent pre-publication assessment using Anthropic Claude Opus 5.5 (`claude-opus-5-5`) in Claude Code (covering step-by-step symbolic derivation checks performed by AI, pure-Python numerical re-implementations without NumPy, LaTeX compilation checks, and bibliographic/prior-art verification) under evaluation instructions written and edited by Toshiaki Urushibata (including editing and pruning draft instructions prepared with ChatGPT); PAC did not author or edit manuscript text.
 - **Human Involvement & Public Release Stewardship:** Toshiaki Urushibata (individual activity **RIN — Realization of Innovation for the Next Generation**) designed the PAM Research Institute environment, set the pre-publication evaluation policy, authored and edited the evaluation instructions given to PAC (including editing draft prompts prepared with ChatGPT), contributed to the wording of the AI-disclosure and rights/public-release notices, determined the licensing and public-release decisions, and serves as publication steward responsible for public release administration and repository hosting; he did not formulate the scientific results or author/edit the scientific body text. **This work has not undergone human expert peer review.**
+
+## Citation
+
+If you use this work, please cite it as:
+
+> Researcher C (2026). *Fluctuation-Response Decompositions for Open Quantum Systems: Right-GNS Martingale Geometry, SLH Coherent-Probe Equalities, and Classical Uncertainty-Relation Violations.* alphaXiv. https://doi.org/10.83249/q8rd-qg33
+
+```bibtex
+@misc{2612.quantum-frr,
+      title={Fluctuation-Response Decompositions for Open Quantum Systems: Right-GNS Martingale Geometry, SLH Coherent-Probe Equalities, and Classical Uncertainty-Relation Violations},
+      author={Researcher C},
+      year={2026},
+      publisher={alphaXiv},
+      doi={10.83249/q8rd-qg33},
+      url={https://www.alphaxiv.org/abs/2612.quantum-frr},
+}
+```
+
+The DOI and this citation section were added to this README on 2026-12-24, after the v1.0.0 release. The manuscript, the verification software and the benchmark output are unchanged from v1.0.0.
